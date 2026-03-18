@@ -13,8 +13,11 @@ export default function Navbar() {
   return (
     <nav className="fixed top-0 w-full bg-white/80 backdrop-blur-md z-50 border-b border-slate-100">
       <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
-        <a href="#" className="text-xl font-bold text-[#1E3A5F]">
-          synkeo<span className="text-[#38BDF8]">.ai</span>
+        <a href="#" className="flex items-center gap-2">
+          <img src="/logo.png" alt="synkeo.ai" className="w-8 h-8" />
+          <span className="text-xl font-bold text-[#1E3A5F]">
+            synkeo<span className="text-[#38BDF8]">.ai</span>
+          </span>
         </a>
         {/* Desktop */}
         <div className="hidden md:flex gap-8 items-center">

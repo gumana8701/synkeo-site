@@ -4,6 +4,7 @@ export default function Footer() {
       <div className="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
         <div className="text-sm text-[#475569]">
           © {new Date().getFullYear()}{" "}
+          <img src="/logo.png" alt="synkeo.ai" className="w-5 h-5 inline-block mr-1" />
           <span className="font-semibold text-[#1E3A5F]">
             synkeo<span className="text-[#38BDF8]">.ai</span>
           </span>{" "}
