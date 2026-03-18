@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+:root {
+  --sky: #38BDF8;
+  --navy: #1E3A5F;
+  --lavender: #C4B5FD;
+  --teal: #2DD4BF;
+  --slate: #475569;
+  --light: #F1F5F9;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
